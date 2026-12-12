@@ -1,0 +1,28 @@
+{
+  "name": "course-api",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+ "scripts": {
+  "start": "node server.js",
+  "dev": "nodemon server.js"
+},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Omarkohla123/Lab9web.git"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Omarkohla123/Lab9web/issues"
+  },
+  "homepage": "https://github.com/Omarkohla123/Lab9web#readme",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "mongoose": "^9.13.4"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
