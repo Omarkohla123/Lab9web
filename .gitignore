@@ -1,4 +1,10 @@
+<<<<<<< HEAD
 .env
 package.json
 node_modules/
+=======
+.env
+package.json
+node_modules/
+>>>>>>> c4ee612 (ggg)
 package-lock.json
